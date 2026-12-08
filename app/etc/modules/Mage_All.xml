@@ -21,7 +21,7 @@
  *
  * @category    Mage
  * @package     Mage_Core
- * @copyright   Copyright (c) 2006-2015 X.commerce, Inc. (http://www.magento.com)
+ * @copyright   Copyright (c) 2006-2014 X.commerce, Inc. (http://www.magento.com)
  * @license     http://opensource.org/licenses/afl-3.0.php  Academic Free License (AFL 3.0)
  */
 -->
@@ -253,11 +253,11 @@
             <codePool>core</codePool>
             <depends>
                 <Mage_Core/>
-        <!--<Mage_Review/>-->
+        <Mage_Review/>
             </depends>
         </Mage_Rating>
         <Mage_Review>
-            <active>false</active>
+            <active>true</active>
             <codePool>core</codePool>
             <depends>
                 <Mage_Catalog/>
@@ -265,7 +265,7 @@
             </depends>
         </Mage_Review>
         <Mage_Tag>
-            <active>false</active>
+            <active>true</active>
             <codePool>core</codePool>
             <depends>
                 <Mage_Catalog/>
@@ -289,7 +289,7 @@
             </depends>
         </Mage_Reports>
         <Mage_Newsletter>
-            <active>false</active>
+            <active>true</active>
             <codePool>core</codePool>
             <depends>
                 <Mage_Core/>
@@ -307,7 +307,7 @@
             </depends>
         </Mage_Tax>
         <Mage_Wishlist>
-            <active>false</active>
+            <active>true</active>
             <codePool>core</codePool>
             <depends>
                 <Mage_Customer/>
@@ -379,7 +379,7 @@
                 <Mage_CatalogInventory/>
                 <Mage_Sales/>
                 <Mage_SalesRule/>
-                <!--<Mage_Wishlist/>-->
+                <Mage_Wishlist/>
              </depends>
         </Mage_Rss>
         <Mage_ProductAlert>
